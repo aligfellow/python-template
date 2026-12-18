@@ -98,10 +98,10 @@ my-new-project/
 If a project was created with `copier copy`, pull in template improvements with:
 
 ```bash
-copier update --trust
+uvx copier update --trust --defaults
 ```
 
-`--trust` is required because the template defines tasks (used for `git init` on first copy). The tasks don't run during update, but copier requires trust for any template that declares them.
+Drop `--defaults` (or pass `-d key=value`) to re-answer template questions. `--trust` is required because the template defines tasks (used for `git init` on first copy). The tasks don't run during update, but copier requires trust for any template that declares them.
 
 ## Codecov setup
 
